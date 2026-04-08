@@ -30,7 +30,10 @@
 \setbeamercolor{block title example}{bg=green!20}
 
 % fonts
-\usepackage[T1]{fontenc}
+\usepackage{iftex}
+\ifPDFTeX
+    \usepackage[T1]{fontenc}
+\fi
 \usepackage{mathrsfs}
 \usepackage{calligra}
 \usepackage{bm}
